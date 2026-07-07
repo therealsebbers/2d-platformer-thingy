@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -13,14 +13,14 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ground
+  - Player
+  - Enemies
+  - PlayerProjectiles
+  - EnemyProjectiles
+  - Collectibles
+  - Triggers
+  - OneWayPlatforms
   - 
   - 
   - 
@@ -38,6 +38,27 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 439224907
+    locked: 0
+  - name: Midground
+    uniqueID: 1828879083
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Enemies
+    uniqueID: 2018080807
+    locked: 0
+  - name: Player
+    uniqueID: 3336403681
+    locked: 0
+  - name: Foreground
+    uniqueID: 1766360933
+    locked: 0
+  - name: UI
+    uniqueID: 1547847999
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
